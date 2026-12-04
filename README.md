@@ -1,8 +1,8 @@
 # IcedTea
 
-IcedTea is a warm dark theme built primarily for [Ghostty](https://ghostty.org),
-with matching presets for iTerm2 and VS Code / Cursor so your terminal and
-editor stay visually consistent.
+IcedTea is a warm dark theme built primarily for [Ghostty](https://ghostty.org)
+and [Rex](https://www.superlogical.com/rex), with matching presets for iTerm2
+and VS Code / Cursor so your terminal and editor stay visually consistent.
 
 It's derived from Arthur's [Cognac](https://github.com/ArtSabintsev/Cognac)
 palette — a soft charcoal background with muted, alluring tones — but retuned
@@ -15,6 +15,7 @@ and prompts.
 ## What's included
 
 - **Ghostty** — `ghostty/IcedTea` (primary target)
+- **Rex** — imports `ghostty/IcedTea` natively
 - **iTerm2** — `iterm/IcedTea.itermcolors`
 - **VS Code / Cursor** — `themes/icedtea-color-theme.json` (+ `package.json` extension manifest)
 
@@ -36,6 +37,20 @@ theme = IcedTea
 ```
 
 Reload Ghostty's configuration after changing the theme.
+
+### Rex
+
+Import `ghostty/IcedTea` from:
+
+```text
+Rex Settings -> Themes -> Import
+```
+
+Or import and select it from the CLI (requires **Settings -> General -> Remote Control**):
+
+```sh
+rex -C <client> do client.theme.import path=/absolute/path/to/icedtea/ghostty/IcedTea
+```
 
 ### iTerm2
 
