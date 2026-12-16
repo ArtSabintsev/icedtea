@@ -2,7 +2,7 @@
   "name": "icedtea",
   "displayName": "IcedTea",
   "description": "A warm dark theme tuned for readable long sessions.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "publisher": "arthur",
   "repository": {
     "type": "git",
@@ -16,6 +16,7 @@
     "assets",
     "ghostty",
     "iterm",
+    "scripts",
     "themes"
   ],
   "categories": [

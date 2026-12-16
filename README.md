@@ -1,8 +1,8 @@
 # IcedTea
 
 IcedTea is a warm dark theme built primarily for [Ghostty](https://ghostty.org)
-and [Rex](https://www.superlogical.com/rex), with matching presets for iTerm2
-and VS Code / Cursor so your terminal and editor stay visually consistent.
+and [Rex](https://www.superlogical.com/rex), with matching presets for iTerm2,
+VS Code / Cursor, and Grok Build so your terminal and editor stay visually consistent.
 
 It's derived from Arthur's [Cognac](https://github.com/ArtSabintsev/Cognac)
 palette — a soft charcoal background with muted, alluring tones — but retuned
@@ -18,6 +18,7 @@ and prompts.
 - **Rex** — imports `ghostty/IcedTea` natively
 - **iTerm2** — `iterm/IcedTea.itermcolors`
 - **VS Code / Cursor** — `themes/icedtea-color-theme.json` (+ `package.json` extension manifest)
+- **Grok Build** — the same color theme. `scripts/install-grok-build.sh` also links it into the Agent window.
 
 ## Install
 
@@ -75,6 +76,17 @@ git clone https://github.com/ArtSabintsev/icedtea.git ~/.cursor/extensions/arthu
 ```
 
 Then select `IcedTea` from the color theme picker.
+
+### Grok Build
+
+Grok Build reads Cursor's extension directory, and its Agent window reads a second copy of the theme from Cursor's user-theme folder. Clone this repo, then run the installer:
+
+```sh
+git clone https://github.com/ArtSabintsev/icedtea.git ~/Developer/icedtea
+~/Developer/icedtea/scripts/install-grok-build.sh
+```
+
+Restart Grok Build. The script selects IcedTea for dark mode and leaves light mode alone. If this checkout already lives at `~/.cursor/extensions/arthur.icedtea`, run the script from there.
 
 ## Core Palette
 
