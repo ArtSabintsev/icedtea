@@ -2,7 +2,8 @@
 
 IcedTea is a warm dark theme built primarily for [Ghostty](https://ghostty.org)
 and [Rex](https://www.superlogical.com/rex), with matching presets for iTerm2,
-VS Code / Cursor, and Grok Build so your terminal and editor stay visually consistent.
+VS Code / Cursor, Grok Build, and T3 Code so your terminal and editors stay
+visually consistent.
 
 It's derived from Arthur's [Cognac](https://github.com/ArtSabintsev/Cognac)
 palette — a soft charcoal background with muted, alluring tones — but retuned
@@ -19,6 +20,7 @@ and prompts.
 - **iTerm2** — `iterm/IcedTea.itermcolors`
 - **VS Code / Cursor** — `themes/icedtea-color-theme.json` (+ `package.json` extension manifest)
 - **Grok Build** — the same color theme. `scripts/install-grok-build.sh` also links it into the Agent window.
+- **T3 Code** — `t3/icedtea.json` (+ `scripts/install-t3.sh` to publish and set it as the environment theme)
 
 ## Install
 
@@ -87,6 +89,23 @@ git clone https://github.com/ArtSabintsev/icedtea.git ~/Developer/icedtea
 ```
 
 Restart Grok Build. The script selects IcedTea for dark mode and leaves light mode alone. If this checkout already lives at `~/.cursor/extensions/arthur.icedtea`, run the script from there.
+
+### T3 Code
+
+Publish `t3/icedtea.json` and set it as the environment theme via the installer:
+
+```sh
+git clone https://github.com/ArtSabintsev/icedtea.git ~/Developer/icedtea
+~/Developer/icedtea/scripts/install-t3.sh
+```
+
+Or publish it directly with the `t3` CLI:
+
+```sh
+t3 theme set ~/Developer/icedtea/t3/icedtea.json --id icedtea
+```
+
+T3 Code picks up the theme live in both the desktop and web apps.
 
 ## Core Palette
 
