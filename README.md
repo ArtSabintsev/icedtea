@@ -20,7 +20,7 @@ and prompts.
 - **iTerm2** — `iterm/IcedTea.itermcolors`
 - **VS Code / Cursor** — `themes/icedtea-color-theme.json` (+ `package.json` extension manifest)
 - **Grok Build** — the same color theme. `scripts/install-grok-build.sh` also links it into the Agent window.
-- **T3 Code** — `t3/icedtea.json` (+ `scripts/install-t3.sh` to publish and set it as the environment theme)
+- **T3 Code** — `t3/icedtea.json` (+ `scripts/install-t3.sh` to publish and set it as the environment theme, and `t3/terminal-palette.sh` for the 16 ANSI terminal colors)
 
 ## Install
 
@@ -106,6 +106,12 @@ t3 theme set ~/Developer/icedtea/t3/icedtea.json --id icedtea
 ```
 
 T3 Code picks up the theme live in both the desktop and web apps.
+
+T3 Code's embedded terminal (`libghostty-vt`) hardcodes its default 16 ANSI colors instead of reading them from theme JSON. To align ANSI colors with IcedTea too, source `t3/terminal-palette.sh` from `~/.zshrc` or `~/.bashrc` (it only emits OSC 4 sequences when `TERM_PROGRAM=t3code`):
+
+```sh
+[[ -r "$HOME/Developer/icedtea/t3/terminal-palette.sh" ]] && source "$HOME/Developer/icedtea/t3/terminal-palette.sh"
+```
 
 ## Core Palette
 
